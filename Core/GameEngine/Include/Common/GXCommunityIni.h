@@ -21,7 +21,9 @@ inline unsigned int gxIniCrcSalt()
 {
 #if defined(__ANDROID__)
 	static const unsigned int kCommunitySalt = 0x464C5558u; // "FLUX"
-	return strcmp(gxAndroidPackageName(), "com.generalsx.flux.community") == 0 ? kCommunitySalt : 0u;
+	const char *pkg = gxAndroidPackageName();
+	return (strcmp(pkg, "com.generalsx.flux.community") == 0 ||
+		strcmp(pkg, "com.osamagenerals.flux") == 0) ? kCommunitySalt : 0u;
 #else
 	return 0u;
 #endif

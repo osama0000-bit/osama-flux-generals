@@ -26,7 +26,7 @@ inline const char *gxAndroidPackageName()
 				*colon = '\0';
 		}
 		if (name[0] == '\0' || strchr(name, '.') == nullptr)
-			snprintf(name, sizeof(name), "%s", "com.generalsx.flux.community");
+			snprintf(name, sizeof(name), "%s", "com.osamagenerals.flux");
 	}
 	return name;
 }
