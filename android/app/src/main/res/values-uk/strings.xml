@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">Скасувати</string>
 
 
@@ -525,7 +525,7 @@
     <string name="legal_credits_desc">Ліцензії, авторство й подяки для цієї збірки.</string>
     <string name="legal_credits_button">Правова інформація та автори</string>
     <string name="setup_logging_perf_warning">Увімкнення журналів може знизити продуктивність гри.</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">Тека гри</string>
     <string name="setup_game_directory_hint">Тека, у якій лежать архіви .big гри.</string>
     <string name="setup_folder_status_ok">Стан: усе гаразд</string>
@@ -814,12 +814,13 @@
     <string name="whats_new_row">Що нового</string>
     <string name="whats_new_row_desc">Головне в цій версії</string>
     <string name="help_telegram_title">Наш Telegram</string>
-    <string name="help_telegram_desc">Новини, тестові збірки й допомога від інших гравців — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">Новини, тестові збірки й допомога від інших гравців — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">Немає застосунку, який відкриє посилання. Відкрийте %1$s у браузері.</string>
     <string name="crossplay_notice_title">Гра Android з Android</string>
     <string name="crossplay_notice_body">Кросплей із PC тимчасово вимкнено заради дотримання правил і стабільності. Ми тісно працюємо з командою GeneralsOnline і повернемо його в наступному оновленні. Гра Android з Android повністю підтримується.</string>
     <string name="credits_pioneers_title">Першопрохідці</string>
     <string name="credits_pioneers_intro">Ця збірка стоїть на роках чужої праці. Дякуємо.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">Порт GeneralsZH на Android: версія для телефона, сенсорне керування та GeneralsOnline на Android</string>
     <string name="credits_role_fbraz3">GeneralsX: кросплатформний порт, з якого виросла ця збірка</string>
     <string name="credits_role_fighter19">Порт на Linux з DXVK і SDL3: основа графіки та платформи</string>
@@ -1253,7 +1254,7 @@
     <string name="fps_hint_msaa_2x" formatted="false">Приблизно на 5–10% менше FPS</string>
     <string name="fps_hint_msaa_4x" formatted="false">Приблизно на 10–15% менше FPS</string>
     <string name="fps_hint_msaa_8x" formatted="false">Приблизно на 20–30% менше FPS</string>
-    <string name="onboarding_1_title">Ласкаво просимо до Flux Generals!</string>
+    <string name="onboarding_1_title">Ласкаво просимо до Generals!</string>
     <string name="onboarding_1_body">Zero Hour на вашому телефоні. Коротка екскурсія – 30 секунд.</string>
     <string name="onboarding_2_title">Головна: усе починається тут</string>
     <string name="onboarding_2_body">Грати, грати онлайн, ваші моди й онлайн-лобі — в один дотик.</string>
@@ -1320,7 +1321,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">Стиль керування</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">Стиль ONA</string>
     <string name="ona_style_help">Керування в стилі Winlator просто в грі: кнопки, ряди цифр, хрестовина й аналоговий стик. Стик і хрестовина рухають камеру (стрілки). Не потрібні інші застосунки чи дозволи. З наступного запуску гри.</string>
     <string name="ona_profile_title">Профіль</string>

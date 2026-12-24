@@ -787,6 +787,7 @@
     <string name="crossplay_notice_body">اللعب مع الـ PC متوقف مؤقتاً عشان نحافظ على استقرار السيرفرات ونمشي صح مع مطورين GeneralsOnline. هنرجعه تاني في التحديث الجاي بإذن الله. دلوقتي تقدر تلعب أندرويد مع أندرويد عادي جداً.</string>
     <string name="credits_pioneers_title">الرواد</string>
     <string name="credits_pioneers_intro">النسخة دي قايمة على سنين من شغل ناس تانية. شكرًا ليهم.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">بورت GeneralsZH على Android: نسخة الموبايل، والتحكم باللمس، وGeneralsOnline على Android</string>
     <string name="credits_role_fbraz3">GeneralsX: البورت اللي شغال على كذا نظام واللي النسخة دي طالعة منه</string>
     <string name="credits_role_fighter19">بورت Linux بـ DXVK وSDL3: أساس الجرافيك والنظام</string>

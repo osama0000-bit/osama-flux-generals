@@ -27,7 +27,7 @@ final class WhatsNew {
     // GeneralsX @feature Flux Build 13/11/2026 v1.4.5 12195 The 1.4.5 highlights (OnboardingActivity marks this seen
     // on a fresh install, which gets the tour instead).
     // GeneralsX @feature Flux Build 28/11/2026 v1.5 12217 The community line is 1.5 (owner); its highlights.
-    static final String RELEASE_LINE = "1.5";
+    static final String RELEASE_LINE = "osama-1";
     static final String PREF_SEEN = "gx_whats_new_seen";
 
     /** Each highlight: icon, title, body. */

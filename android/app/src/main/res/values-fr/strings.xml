@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">Annuler</string>
 
 
@@ -525,7 +525,7 @@
     <string name="legal_credits_desc">Licences, auteurs et crédits de cette version.</string>
     <string name="legal_credits_button">Voir les mentions légales et crédits</string>
     <string name="setup_logging_perf_warning">Activer les journaux peut réduire les performances du jeu.</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">Dossier du jeu</string>
     <string name="setup_game_directory_hint">Le dossier qui contient les archives .big du jeu.</string>
     <string name="setup_folder_status_ok">État : semble correct</string>
@@ -814,12 +814,13 @@
     <string name="whats_new_row">Nouveautés</string>
     <string name="whats_new_row_desc">Les points forts de cette version</string>
     <string name="help_telegram_title">Rejoignez notre Telegram</string>
-    <string name="help_telegram_desc">Nouveautés, versions de test et aide des autres joueurs — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">Nouveautés, versions de test et aide des autres joueurs — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">Aucune application ne peut ouvrir ce lien. Ouvrez %1$s dans un navigateur.</string>
     <string name="crossplay_notice_title">Parties Android contre Android</string>
     <string name="crossplay_notice_body">Le Crossplay avec PC est temporairement désactivé pour garantir la conformité et la stabilité. Nous travaillons en étroite collaboration avec l’équipe GeneralsOnline et le réactiverons dans la prochaine mise à jour. Les parties Android contre Android sont entièrement prises en charge.</string>
     <string name="credits_pioneers_title">Pionniers</string>
     <string name="credits_pioneers_intro">Cette version repose sur des années de travail d’autres personnes. Merci.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">Portage Android de GeneralsZH : la version téléphone, les commandes tactiles et GeneralsOnline sur Android</string>
     <string name="credits_role_fbraz3">GeneralsX : le portage multiplateforme dont cette version est issue</string>
     <string name="credits_role_fighter19">Portage Linux avec DXVK et SDL3 : la base graphique et système</string>
@@ -1253,7 +1254,7 @@
     <string name="fps_hint_msaa_2x" formatted="false">Environ 5–10 % de FPS en moins</string>
     <string name="fps_hint_msaa_4x" formatted="false">Environ 10–15 % de FPS en moins</string>
     <string name="fps_hint_msaa_8x" formatted="false">Environ 20–30 % de FPS en moins</string>
-    <string name="onboarding_1_title">Bienvenue dans Flux Generals !</string>
+    <string name="onboarding_1_title">Bienvenue dans Generals !</string>
     <string name="onboarding_1_body">Zero Hour sur ton téléphone. Visite rapide – 30 secondes.</string>
     <string name="onboarding_2_title">Accueil : tout commence ici</string>
     <string name="onboarding_2_body">Jouer, Jouer en ligne, vos mods et salons en ligne – en un geste.</string>
@@ -1320,7 +1321,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">Style de contrôle</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">Style ONA</string>
     <string name="ona_style_help">Des contrôles façon Winlator dessinés dans le jeu : boutons, rangées de chiffres, croix directionnelle et stick analogique. Le stick et la croix déplacent la caméra (flèches). Aucune autre appli ni autorisation nécessaire. Au prochain lancement du jeu.</string>
     <string name="ona_profile_title">Profil</string>

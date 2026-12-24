@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">لغو</string>
 
 
@@ -525,7 +525,7 @@
     <string name="legal_credits_desc">مجوزها، پدیدآورندگان و قدردانی‌های این نسخه.</string>
     <string name="legal_credits_button">نمایش اطلاعات حقوقی و قدردانی</string>
     <string name="setup_logging_perf_warning">فعال کردن گزارش‌ها ممکن است عملکرد بازی را کاهش دهد.</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">پوشه بازی</string>
     <string name="setup_game_directory_hint">پوشه‌ای که فایل‌های ‎.big بازی در آن است.</string>
     <string name="setup_folder_status_ok">وضعیت: درست به نظر می‌رسد</string>
@@ -814,12 +814,13 @@
     <string name="whats_new_row">تازه‌ها</string>
     <string name="whats_new_row_desc">مهم‌ترین نکات این نسخه</string>
     <string name="help_telegram_title">به تلگرام ما بپیوندید</string>
-    <string name="help_telegram_desc">خبرها، نسخه‌های آزمایشی و کمک از بازیکنان دیگر — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">خبرها، نسخه‌های آزمایشی و کمک از بازیکنان دیگر — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">هیچ برنامه‌ای اینجا نمی‌تواند این پیوند را باز کند. %1$s را در مرورگر باز کنید.</string>
     <string name="crossplay_notice_title">بازی اندروید با اندروید</string>
     <string name="crossplay_notice_body">بازی مشترک با PC برای رعایت قوانین و پایداری موقتاً غیرفعال است. ما از نزدیک با تیم GeneralsOnline کار می‌کنیم و آن را در به‌روزرسانی بعدی دوباره فعال می‌کنیم. بازی اندروید با اندروید کاملاً پشتیبانی می‌شود.</string>
     <string name="credits_pioneers_title">پیشگامان</string>
     <string name="credits_pioneers_intro">این نسخه بر سال‌ها کار دیگران استوار است. سپاس.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">پورت اندروید GeneralsZH: نسخهٔ گوشی، کنترل لمسی و GeneralsOnline روی اندروید</string>
     <string name="credits_role_fbraz3">GeneralsX: پورت چندسکویی که این نسخه از آن رشد کرده است</string>
     <string name="credits_role_fighter19">پورت لینوکس با DXVK و SDL3: پایهٔ گرافیک و سکو</string>
@@ -1253,7 +1254,7 @@
     <string name="fps_hint_msaa_2x">حدود ۵–۱۰٪ FPS کمتر</string>
     <string name="fps_hint_msaa_4x">حدود ۱۰–۱۵٪ FPS کمتر</string>
     <string name="fps_hint_msaa_8x">حدود ۲۰–۳۰٪ FPS کمتر</string>
-    <string name="onboarding_1_title">به Flux Generals خوش آمدید!</string>
+    <string name="onboarding_1_title">به Generals خوش آمدید!</string>
     <string name="onboarding_1_body">Zero Hour روی گوشی شما. گشت کوتاه – ۳۰ ثانیه.</string>
     <string name="onboarding_2_title">خانه: همه‌چیز از اینجا شروع می‌شود</string>
     <string name="onboarding_2_body">بازی، بازی آنلاین، مادها و لابی‌های آنلاین — با یک لمس.</string>
@@ -1320,7 +1321,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">سبک کنترل</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">سبک ONA</string>
     <string name="ona_style_help">کنترل‌هایی به سبک Winlator داخل خود بازی: دکمه‌ها، ردیف اعداد، D-pad و استیک آنالوگ. استیک و D-pad دوربین را جابه‌جا می‌کنند (کلیدهای جهت). به برنامهٔ دیگر یا مجوز نیازی نیست. از اجرای بعدی بازی.</string>
     <string name="ona_profile_title">پروفایل</string>

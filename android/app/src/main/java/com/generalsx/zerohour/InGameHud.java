@@ -262,7 +262,7 @@ final class InGameHud {
         if (keepFull(id)) {
             b.animate().cancel();
             b.setAlpha(1f); // lit / armed / editing: never faded
-        } else if (sOwner != null && prefs(sOwner).getBoolean(PREF_FADE, true)) {
+        } else if (sOwner != null && prefs(sOwner).getBoolean(PREF_FADE, false)) {
             // Review 12194: "G" disarmed (or "i" switched off) after the fade ran -- fade it again later.
             sFadeHandler.removeCallbacks(sFadeOut);
             sFadeHandler.postDelayed(sFadeOut, FADE_AFTER_MS);
@@ -356,14 +356,14 @@ final class InGameHud {
             }
         }
         final GeneralsZHActivity owner = sOwner;
-        if (owner != null && prefs(owner).getBoolean(PREF_FADE, true)) {
+        if (owner != null && prefs(owner).getBoolean(PREF_FADE, false)) {
             sFadeHandler.postDelayed(sFadeOut, FADE_AFTER_MS);
         }
     }
 
     private static void fadeOut() {
         final GeneralsZHActivity owner = sOwner;
-        if (owner == null || !prefs(owner).getBoolean(PREF_FADE, true)) {
+        if (owner == null || !prefs(owner).getBoolean(PREF_FADE, false)) {
             return;
         }
         int pct = prefs(owner).getInt(PREF_FADE_OPACITY, DEFAULT_FADE_OPACITY);

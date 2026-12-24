@@ -80,7 +80,7 @@ final class TouchControlConfig {
     private static final int[] KEY_CODES = buildKeyCodes();
     private static final String[] KEY_NAMES = buildKeyNames();
 
-    boolean enabled = true;
+    boolean enabled = false;
     float panSensitivity = 1.0f;
     float buttonScale = 1.0f;
     float buttonOpacity = 0.78f;
@@ -306,7 +306,7 @@ final class TouchControlConfig {
         // method treated enabled=false as corruption and wrote the default E/Q/W/R layout back
         // with enabled=true, which is exactly why the panel reappeared with factory sizes after
         // the player had switched it off.
-        config.enabled = prefs.getBoolean(PREF_ENABLED, true);
+        config.enabled = prefs.getBoolean(PREF_ENABLED, false);
         config.panSensitivity = clamp(prefs.getFloat(PREF_PAN_SENSITIVITY, 1.0f), 0.35f, 2.5f);
         config.buttonScale = clamp(prefs.getFloat(PREF_BUTTON_SCALE, 1.0f), 0.5f, 2.5f); // GeneralsX @bugfix Flux Build 08/11/2026 v1.4.2 round 3 review: the per-button and slider ranges
         config.buttonOpacity = clamp(prefs.getFloat(PREF_BUTTON_OPACITY, 0.78f), 0.15f, 1.0f);
@@ -486,7 +486,7 @@ final class TouchControlConfig {
             throw new Exception("The profile contains more than " + MAX_BUTTONS + " buttons");
         }
         TouchControlConfig config = new TouchControlConfig();
-        config.enabled = root.optBoolean(PREF_ENABLED, true);
+        config.enabled = root.optBoolean(PREF_ENABLED, false);
         config.panSensitivity = clamp((float) root.optDouble("panSensitivity", 1.0d), 0.35f, 2.5f);
         config.buttonScale = clamp((float) root.optDouble("buttonScale", 1.0d), 0.5f, 2.5f); // GeneralsX @bugfix Flux Build 08/11/2026 v1.4.2 round 3 review: the per-button and slider ranges
         config.buttonOpacity = clamp((float) root.optDouble("buttonOpacity", 0.78d), 0.15f, 1.0f);

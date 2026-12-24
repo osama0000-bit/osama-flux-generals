@@ -47,18 +47,8 @@ final class LocaleHelper {
 
     static final String PREFS_NAME = "generalszh_setup";
     static final String PREF_LANGUAGE_TAG = "language_tag";
-    // GeneralsX @feature Flux Build 10/11/2026 Arabic style: off = White Arabic (values-ar), on = the
-    // Egyptian slang of earlier builds (values-ar-rEG). Forced either way, so an ar-EG phone gets White
-    // Arabic unless the player turns this on.
-    static final String PREF_EGYPTIAN_SLANG = "arabic_egyptian_slang";
-
-    static boolean useEgyptianSlang(Context ctx) {
-        return ctx.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).getBoolean(PREF_EGYPTIAN_SLANG, false);
-    }
-
-    static void setEgyptianSlang(Context ctx, boolean on) {
-        ctx.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).edit().putBoolean(PREF_EGYPTIAN_SLANG, on).apply();
-    }
+    // Generals build: Arabic is always Fusha (values-ar); the Egyptian-slang
+    // option of the Flux build was removed, so values-ar-rEG is never selected.
 
     /** Whether the launcher is shown in Arabic (saved choice, or the system language when System Default). */
     static boolean isArabic(Context ctx) {
@@ -95,7 +85,7 @@ final class LocaleHelper {
         String tag = getSavedLanguageTag(base);
         Locale locale;
         if (tag == null || tag.isEmpty()) {
-            // "System Default": leave the base context alone, except to pick the Arabic style.
+            // "System Default": leave the base context alone, except to force Fusha for Arabic.
             Configuration cfg = base.getResources().getConfiguration();
             Locale sys = Build.VERSION.SDK_INT >= Build.VERSION_CODES.N ? cfg.getLocales().get(0) : cfg.locale;
             if (sys == null || !"ar".equals(sys.getLanguage())) {
@@ -106,7 +96,7 @@ final class LocaleHelper {
             locale = Locale.forLanguageTag(tag);
         }
         if ("ar".equals(locale.getLanguage())) {
-            locale = useEgyptianSlang(base) ? new Locale("ar", "EG") : new Locale("ar");
+            locale = new Locale("ar");
         }
         Locale.setDefault(locale);
 

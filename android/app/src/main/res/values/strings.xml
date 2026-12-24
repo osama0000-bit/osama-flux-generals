@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">Cancel</string>
 
 
-    <string name="about_flux_credits">Flux Build %1$s — Maintained &amp; Developed by Flux</string>
+    <string name="about_flux_credits">Generals %1$s — by osama0000-bit, based on Flux Build</string>
 
 
     <string name="setup_window_title">Generals Settings</string>
@@ -594,7 +594,7 @@
     <string name="legal_credits_desc">Licensing, authorship, and credits for this build.</string>
     <string name="legal_credits_button">View Legal &amp; Credits</string>
     <string name="setup_logging_perf_warning">Enabling logs may reduce game performance.</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">Game Directory</string>
     <string name="setup_game_directory_hint">The folder that holds the game\'s .big archives.</string>
     <string name="setup_folder_status_ok">Status: Looks correct</string>
@@ -820,18 +820,19 @@
     <string name="credits_role_lead">Lead Developer</string>
     <string name="credits_role_codev">Co-Developer &amp; Tester</string>
     <string name="credits_role_tester">Tester</string>
-    <string name="whats_new_title">What’s new in Flux Build %1$s</string>
+    <string name="whats_new_title">What’s new in Generals %1$s</string>
     <string name="whats_new_intro">Highlights since the last release:</string>
     <string name="whats_new_button">Got it</string>
     <string name="whats_new_row">What’s new</string>
     <string name="whats_new_row_desc">The highlights of this version</string>
     <string name="help_telegram_title">Join our Telegram</string>
-    <string name="help_telegram_desc">News, test builds and help from other players — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">News, test builds and help from other players — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">No app here can open the link. Open %1$s in a browser.</string>
     <string name="crossplay_notice_title">Android-to-Android play</string>
     <string name="crossplay_notice_body">PC Crossplay is temporarily disabled to ensure compliance and stability. We are working closely with the GeneralsOnline team and will re-enable it in the next update. Android-to-Android play is fully supported.</string>
     <string name="credits_pioneers_title">Pioneers</string>
     <string name="credits_pioneers_intro">This build stands on years of work by others. Thank you.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">GeneralsZH Android port: the phone build, touch controls and GeneralsOnline on Android</string>
     <string name="credits_role_fbraz3">GeneralsX: the cross-platform port this build grows from</string>
     <string name="credits_role_fighter19">Linux port with DXVK and SDL3: the graphics and platform base</string>
@@ -1265,7 +1266,7 @@
     <string name="fps_hint_msaa_2x" formatted="false">About 5–10% lower FPS</string>
     <string name="fps_hint_msaa_4x" formatted="false">About 10–15% lower FPS</string>
     <string name="fps_hint_msaa_8x" formatted="false">About 20–30% lower FPS</string>
-    <string name="onboarding_1_title">Welcome to Flux Generals!</string>
+    <string name="onboarding_1_title">Welcome to Generals!</string>
     <string name="onboarding_1_body">Zero Hour on your phone. Quick tour – 30 seconds.</string>
     <string name="onboarding_2_title">Home: it all starts here</string>
     <string name="onboarding_2_body">Play, Play online, your mods and online lobbies – one tap away.</string>
@@ -1283,20 +1284,20 @@
     <string name="onboarding_lets_play">Let\'s play!</string>
     <string name="onboarding_row">Take the tour again</string>
     <string name="onboarding_row_desc">The six-slide tour from the first launch</string>
-    <string name="whats_new_150_ui_title">PC-style online screens</string>
-    <string name="whats_new_150_ui_body">Welcome, lobby, game setup and Quick Match have a cleaner PC-like layout.</string>
-    <string name="whats_new_150_perf_title">Smoother big battles</string>
-    <string name="whats_new_150_perf_body">Faster smoke and explosions, lighter memory use and faster file loading.</string>
-    <string name="whats_new_150_lobby_title">Smooth online lobby</string>
-    <string name="whats_new_150_lobby_body">Busy lobbies no longer stutter every few seconds.</string>
-    <string name="whats_new_150_buttons_title">Buttons on Android 16 and 17</string>
-    <string name="whats_new_150_buttons_body">The floating buttons show again, and a new switch keeps them always visible.</string>
-    <string name="whats_new_150_observer_title">Observer crash fixed</string>
-    <string name="whats_new_150_observer_body">Holding a player while observing no longer closes the game.</string>
-    <string name="whats_new_150_controls_title">Customize your controls</string>
-    <string name="whats_new_150_controls_body">Edit your ONA controls right from the launcher, no match needed.</string>
-    <string name="whats_new_150_qm_title">Quick Match is back</string>
-    <string name="whats_new_150_qm_body">Find a match in one tap again.</string>
+    <string name="whats_new_150_ui_title">Generals, your way</string>
+    <string name="whats_new_150_ui_body">A new identity for the build, with the same stable online play as Flux.</string>
+    <string name="whats_new_150_perf_title">60 Hz by default</string>
+    <string name="whats_new_150_perf_body">Simulation runs at 60 Hz from the first launch, ready for online.</string>
+    <string name="whats_new_150_lobby_title">Higher camera</string>
+    <string name="whats_new_150_lobby_body">See more of the battlefield with the higher camera enabled by default.</string>
+    <string name="whats_new_150_buttons_title">Cleaner screen</string>
+    <string name="whats_new_150_buttons_body">Extra floating buttons are off by default; turn them on in Controls if you want them.</string>
+    <string name="whats_new_150_observer_title">Updates inside the app</string>
+    <string name="whats_new_150_observer_body">New releases notify you in the launcher and update without leaving the app.</string>
+    <string name="whats_new_150_controls_title">Classic controls</string>
+    <string name="whats_new_150_controls_body">The Classic control scheme, tuned defaults, and skipped intro videos.</string>
+    <string name="whats_new_150_qm_title">News and support</string>
+    <string name="whats_new_150_qm_body">Follow announcements on Home and support development from the Help page.</string>
     <string name="fps_hint_render_tip">Tip: 30 FPS is recommended for Performance mode.</string>
     <string name="setup_switch_show_info">Show Info button (i)</string>
     <string name="setup_switch_show_info_desc">Tap a unit, building or supply pile to see its details.</string>
@@ -1332,7 +1333,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">Control style</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">ONA Style</string>
     <string name="ona_style_help">Winlator-style controls drawn inside the game: buttons, number rows, a D-pad and an analog stick. The stick and the D-pad move the camera (arrow keys). No other app and no permission needed. From the next game start.</string>
     <string name="ona_profile_title">Profile</string>

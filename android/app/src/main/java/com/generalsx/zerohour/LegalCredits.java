@@ -33,7 +33,7 @@ package com.generalsx.zerohour;
  * of GPL-covered code.
  */
 final class LegalCredits {
-    static final String SOURCE_URL = "https://github.com/MYSOREZ/GeneralsZH-Android-Port";
+    static final String SOURCE_URL = "https://github.com/osama0000-bit/osama-flux-generals";
 
     static final String ENGLISH =
         "LEGAL NOTICE\n\n"
@@ -47,10 +47,10 @@ final class LegalCredits {
         + "must supply your own legally obtained copy of the game.\n\n"
         + "The engine source code originates from Electronic Arts' GPL v3 source release and "
         + "from the community ports built on it, including TheSuperHackers, Fighter19, "
-        + "fbraz3/GeneralsX and MYSOREZ/GeneralsZH-Android-Port. Flux Build is a derivative "
+        + "fbraz3/GeneralsX and MYSOREZ/GeneralsZH-Android-Port. Generals is a derivative work of Flux Build, which is a derivative "
         + "work of MYSOREZ/GeneralsZH-Android-Port. The upstream port and its contributors "
         + "retain authorship and ownership of their work.\n\n"
-        + "Flux Build's original additions are © 2026 Flux Build Team and are released under "
+        + "Generals modifications are © 2026 osama0000-bit; Flux Build's original additions are © 2026 Flux Build Team and are released under "
         + "the GNU General Public License version 3, together with Electronic Arts' additional "
         + "terms. Nothing in this notice claims exclusive ownership of the base engine, the "
         + "upstream port, the original game or its assets. You may study, modify and "

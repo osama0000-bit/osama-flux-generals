@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">キャンセル</string>
     <string name="about_flux_credits">Flux Build %1$s — 開発・保守: Flux</string>
     <string name="setup_window_title">Generals 設定</string>
@@ -550,7 +550,7 @@
     <string name="legal_credits_desc">このビルドのライセンス、著作権情報、およびクレジットです。</string>
     <string name="legal_credits_button">法的情報とクレジットを見る</string>
     <string name="setup_logging_perf_warning">ログ記録を有効にすると、ゲームのパフォーマンスが低下する場合があります。</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">ゲームディレクトリ</string>
     <string name="setup_game_directory_hint">ゲームの .big アーカイブが保存されているフォルダ。</string>
     <string name="setup_folder_status_ok">状態: 正常</string>
@@ -786,12 +786,13 @@
     <string name="whats_new_row">新機能</string>
     <string name="whats_new_row_desc">このバージョンの主なハイライト</string>
     <string name="help_telegram_title">Telegram に参加</string>
-    <string name="help_telegram_desc">最新情報、テストビルド、プレイヤー同士のサポート — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">最新情報、テストビルド、プレイヤー同士のサポート — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">リンクを開けるアプリが見つかりません。ブラウザで %1$s を開いてください。</string>
     <string name="crossplay_notice_title">Android 同士の対戦について</string>
     <string name="crossplay_notice_body">規約遵守と安定性確保のため、PC とのクロスプレイは一時的に無効化されています。GeneralsOnline チームと連携して対応を進めており、次回アップデートで再有効化する予定です。Android 同士の対戦は完全に対応しています。</string>
     <string name="credits_pioneers_title">先駆者・貢献者</string>
     <string name="credits_pioneers_intro">このビルドは多くの方々の長年にわたる開発の積み重ねによって成り立っています。心より感謝いたします。</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">GeneralsZH Android 移植版: スマートフォン向けビルド、タッチ操作、Android 版 GeneralsOnline</string>
     <string name="credits_role_fbraz3">GeneralsX: 本ビルドの基盤となったクロスプラットフォーム移植版</string>
     <string name="credits_role_fighter19">DXVK および SDL3 による Linux 移植版: グラフィックスとプラットフォームの基盤</string>
@@ -1214,7 +1215,7 @@
     <string name="fps_hint_msaa_2x" formatted="false">FPS が約 5〜10% 低下</string>
     <string name="fps_hint_msaa_4x" formatted="false">FPS が約 10〜15% 低下</string>
     <string name="fps_hint_msaa_8x" formatted="false">FPS が約 20〜30% 低下</string>
-    <string name="onboarding_1_title">Flux Generals へようこそ！</string>
+    <string name="onboarding_1_title">Generals へようこそ！</string>
     <string name="onboarding_1_body">Zero Hour があなたのスマホで。30秒のクイックガイドです。</string>
     <string name="onboarding_2_title">ホーム: すべてはここから</string>
     <string name="onboarding_2_body">プレイ、オンライン対戦、MOD 管理、オンラインロビーへワンタップでアクセスできます。</string>
@@ -1280,7 +1281,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">操作スタイル</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">ONA Style</string>
     <string name="ona_style_help">ゲーム画面内に直接描画される Winlator 風の仮想コントローラーです（ボタン、数字行、十字キー、アナログスティック）。スティックと十字キーでカメラを移動します（方向キー入力）。外部アプリや追加の権限は不要です。次回ゲーム起動時から適用されます。</string>
     <string name="ona_profile_title">プロファイル</string>

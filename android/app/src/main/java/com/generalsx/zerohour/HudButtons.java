@@ -42,7 +42,7 @@ final class HudButtons {
 
     static boolean isEnabled(Context ctx, int id) {
         String key = PREF_SHOW[id];
-        return key == null || prefs(ctx).getBoolean(key, true);
+        return key == null || prefs(ctx).getBoolean(key, false);
     }
 
     static void setEnabled(Context ctx, int id, boolean on) {

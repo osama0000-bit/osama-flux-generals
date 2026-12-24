@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">Otkazati</string>
 
 
@@ -525,7 +525,7 @@
     <string name="legal_credits_desc">Licencije, avtorstvo i blagodarnosti za tutu verziju.</string>
     <string name="legal_credits_button">Pokazati pravnu informaciju i avtorov</string>
     <string name="setup_logging_perf_warning">Vključenje žurnalov može sniziti produktivnost igry.</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">Papka igry</string>
     <string name="setup_game_directory_hint">Papka, v kojej sut arhivy .big igry.</string>
     <string name="setup_folder_status_ok">Stan: vsё v porędku</string>
@@ -814,12 +814,13 @@
     <string name="whats_new_row">Čto jest novo</string>
     <string name="whats_new_row_desc">Glavne točky toj versije</string>
     <string name="help_telegram_title">Pridruži se našemu Telegramu</string>
-    <string name="help_telegram_desc">Novosti, testove versije i pomoč od drugyh igračev — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">Novosti, testove versije i pomoč od drugyh igračev — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">Tut nijedna aplikacija ne može otvoriti tu svęzku. Otvori %1$s v brauzeru.</string>
     <string name="crossplay_notice_title">Igra Android s Androidom</string>
     <string name="crossplay_notice_body">Igra s PC jest vremenno izključena radi sobljudanja pravil i stabilnosti. Rabotajemo tesno s komandoju GeneralsOnline i vključimo ju opęt v slědujučem obnovjenju. Igra Android s Androidom jest polno podpirana.</string>
     <string name="credits_pioneers_title">Pionery</string>
     <string name="credits_pioneers_intro">Toj izdanje stoji na lětah raboty drugyh. Hvala.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">Android-port GeneralsZH: telefonna versija, upravjenje dotykom i GeneralsOnline na Androidu</string>
     <string name="credits_role_fbraz3">GeneralsX: međuplatformny port, iz kotorogo rasti toj izdanje</string>
     <string name="credits_role_fighter19">Linux-port s DXVK i SDL3: osnova grafiky i platformy</string>
@@ -1253,7 +1254,7 @@
     <string name="fps_hint_msaa_2x" formatted="false">Okolo 5–10% menje FPS</string>
     <string name="fps_hint_msaa_4x" formatted="false">Okolo 10–15% menje FPS</string>
     <string name="fps_hint_msaa_8x" formatted="false">Okolo 20–30% menje FPS</string>
-    <string name="onboarding_1_title">Dobro došli v Flux Generals!</string>
+    <string name="onboarding_1_title">Dobro došli v Generals!</string>
     <string name="onboarding_1_body">Zero Hour na vašem telefonu. Kratka prohodka – 30 sekund.</string>
     <string name="onboarding_2_title">Glavna: vse začinaje tu</string>
     <string name="onboarding_2_body">Igrati, igrati online, vaše mody i online lobi — jednym tapnutjem.</string>
@@ -1320,7 +1321,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">Stil upravjanja</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">Stil ONA</string>
     <string name="ona_style_help">Upravjanje v stilu Winlator, narisovano v igrě: knopky, rędy cifr, križak i analogovy stik. Stik i križak dvigajut kameru (strělky). Ne trěba drugu aplikaciju ni dozvolu. Od slědnego zapuska igry.</string>
     <string name="ona_profile_title">Profil</string>

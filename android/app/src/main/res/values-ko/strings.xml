@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Flux Generals</string>
+    <string name="app_name">Generals</string>
     <string name="common_cancel">취소</string>
 
 
@@ -525,7 +525,7 @@
     <string name="legal_credits_desc">이 빌드의 라이선스, 저작자 및 제작진 정보입니다.</string>
     <string name="legal_credits_button">법적 고지 및 제작진 보기</string>
     <string name="setup_logging_perf_warning">로그를 켜면 게임 성능이 떨어질 수 있습니다.</string>
-    <string name="app_header_subtitle">FLUX BUILD v%1$s</string>
+    <string name="app_header_subtitle">GENERALS v%1$s</string>
     <string name="setup_card_game_directory">게임 폴더</string>
     <string name="setup_game_directory_hint">게임의 .big 파일이 들어 있는 폴더입니다.</string>
     <string name="setup_folder_status_ok">상태: 정상으로 보입니다</string>
@@ -814,12 +814,13 @@
     <string name="whats_new_row">새로운 기능</string>
     <string name="whats_new_row_desc">이번 버전의 주요 내용</string>
     <string name="help_telegram_title">텔레그램 채널 참여</string>
-    <string name="help_telegram_desc">소식, 테스트 빌드, 다른 플레이어의 도움 — t.me/FluxBuild</string>
+    <string name="help_telegram_desc">소식, 테스트 빌드, 다른 플레이어의 도움 — t.me/GeneralsMobileOnline</string>
     <string name="help_telegram_no_app">이 링크를 열 수 있는 앱이 없습니다. 브라우저에서 %1$s 을(를) 여세요.</string>
     <string name="crossplay_notice_title">안드로이드 대 안드로이드</string>
     <string name="crossplay_notice_body">규정 준수와 안정성을 위해 PC 크로스플레이를 일시적으로 껐습니다. GeneralsOnline 팀과 긴밀히 협력하고 있으며 다음 업데이트에서 다시 켤 예정입니다. 안드로이드끼리의 대전은 완전히 지원됩니다.</string>
     <string name="credits_pioneers_title">개척자</string>
     <string name="credits_pioneers_intro">이 빌드는 다른 사람들의 수년간의 작업 위에 서 있습니다. 감사합니다.</string>
+    <string name="credits_role_flux">The Flux build this version is based on: online play and stability</string>
     <string name="credits_role_mysorez">GeneralsZH Android 포트: 휴대폰 빌드, 터치 조작, Android의 GeneralsOnline</string>
     <string name="credits_role_fbraz3">GeneralsX: 이 빌드가 출발한 크로스 플랫폼 포트</string>
     <string name="credits_role_fighter19">DXVK와 SDL3를 쓴 Linux 포트: 그래픽과 플랫폼의 기반</string>
@@ -1253,7 +1254,7 @@
     <string name="fps_hint_msaa_2x" formatted="false">FPS 약 5–10% 감소</string>
     <string name="fps_hint_msaa_4x" formatted="false">FPS 약 10–15% 감소</string>
     <string name="fps_hint_msaa_8x" formatted="false">FPS 약 20–30% 감소</string>
-    <string name="onboarding_1_title">Flux Generals에 오신 걸 환영합니다!</string>
+    <string name="onboarding_1_title">Generals에 오신 걸 환영합니다!</string>
     <string name="onboarding_1_body">폰에서 즐기는 Zero Hour. 빠른 둘러보기 – 30초.</string>
     <string name="onboarding_2_title">홈: 모든 게 여기서 시작돼요</string>
     <string name="onboarding_2_body">플레이, 온라인 플레이, 모드와 온라인 로비를 한 번에.</string>
@@ -1320,7 +1321,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">조작 방식</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Classic</string>
     <string name="ona_style_ona">ONA 스타일</string>
     <string name="ona_style_help">게임 안에 그려지는 Winlator 스타일 조작: 버튼, 숫자 줄, 방향 패드, 아날로그 스틱. 스틱과 방향 패드는 카메라를 움직입니다(화살표 키). 다른 앱이나 권한이 필요 없습니다. 다음 게임 시작부터 적용됩니다.</string>
     <string name="ona_profile_title">프로필</string>

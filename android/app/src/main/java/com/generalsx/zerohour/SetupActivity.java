@@ -94,7 +94,7 @@ public class SetupActivity extends Activity {
     static final String PREF_SKIP_INTRO = "skip_intro";
 
     static boolean isSkipIntroEnabled(android.content.Context ctx) {
-        return ctx.getSharedPreferences(PREFS_NAME, MODE_PRIVATE).getBoolean(PREF_SKIP_INTRO, false);
+        return ctx.getSharedPreferences(PREFS_NAME, MODE_PRIVATE).getBoolean(PREF_SKIP_INTRO, true);
     }
 
     // GeneralsX @feature Flux Build 23/10/2026 The Graphics tab's "Disable menu shellmap".
@@ -224,7 +224,7 @@ public class SetupActivity extends Activity {
 
     static int getSimHz(android.content.Context ctx) {
         int hz = ctx.getSharedPreferences(PREFS_NAME, MODE_PRIVATE)
-            .getInt(PREF_SIM_HZ, SIM_HZ_RETAIL);
+            .getInt(PREF_SIM_HZ, SIM_HZ_CROSSPLAY);
         return hz == SIM_HZ_CROSSPLAY ? SIM_HZ_CROSSPLAY : SIM_HZ_RETAIL;
     }
 
@@ -303,6 +303,7 @@ public class SetupActivity extends Activity {
         // that crashes. Any future Material/theme incompatibility falls back
         // to a bare-bones plain-widget UI (same actions, no styling) instead
         // of taking the whole Settings app down with it.
+        seedDefaultControlScheme();
         try {
             buildUi();
         } catch (Throwable t) {
@@ -311,6 +312,7 @@ public class SetupActivity extends Activity {
         moveOffVulkanOnce();
         maybeShowSupportPopup();
         maybeShowPerformanceDisclaimerDialog();
+        OsamaUpdateManager.checkAsync(this, false);
         if (savedInstanceState == null) {
             handleSharedImport(getIntent()); // GeneralsX @feature Flux Build 28/11/2026 v1.5 12217 (ImportShareActivity)
         }
@@ -506,7 +508,7 @@ public class SetupActivity extends Activity {
             LinearLayout shell = new LinearLayout(this);
             shell.setOrientation(LinearLayout.VERTICAL);
             appBarTitle = UiKit.appBar(shell, null, "Generals ZH: Flux",
-                getString(R.string.app_header_subtitle, BuildConfig.VERSION_NAME),
+                getString(R.string.app_header_subtitle, BuildConfig.VERSION_NAME.replace("Flux Genrals ", "")),
                 R.drawable.ic_gzh_doc, getString(R.string.setup_button_view_logs), this::onViewLogs);
             navigationTabs = new com.google.android.material.tabs.TabLayout(this);
             navigationTabs.setTabMode(com.google.android.material.tabs.TabLayout.MODE_SCROLLABLE);
@@ -549,7 +551,7 @@ public class SetupActivity extends Activity {
 
         appBarTitle = UiKit.appBarWithLeading(shell, null,
             "Generals ZH: Flux",
-            getString(R.string.app_header_subtitle, BuildConfig.VERSION_NAME),
+            getString(R.string.app_header_subtitle, BuildConfig.VERSION_NAME.replace("Flux Genrals ", "")),
             R.drawable.ic_gzh_menu, getString(R.string.nav_open_menu),
             () -> drawerLayout.openDrawer(GravityCompat.START),
             R.drawable.ic_gzh_doc, getString(R.string.setup_button_view_logs), this::onViewLogs);
@@ -652,7 +654,7 @@ public class SetupActivity extends Activity {
         header.addView(title);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText(getString(R.string.app_header_subtitle, BuildConfig.VERSION_NAME));
+        subtitle.setText(getString(R.string.app_header_subtitle, BuildConfig.VERSION_NAME.replace("Flux Genrals ", "")));
         subtitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         subtitle.setAllCaps(true);
         subtitle.setLetterSpacing(0.14f);
@@ -888,7 +890,7 @@ public class SetupActivity extends Activity {
         }
         UiKit.listRow(page, R.drawable.ic_gzh_sliders, getString(R.string.settings_search_title),
             getString(R.string.settings_search_desc), this::showSettingsSearch);
-        NewsFeed.show(this, page);
+        buildOsamaNewsSection(page);
         // GeneralsX @feature Flux Build 07/11/2026 v1.4.0-community: PC cross-play is off, said on Home.
         // (09/11/2026: restored -- f9bbb3ef had carried the personal-spoofed launcher into this branch.)
         GeneralsOnlineActivity.addCrossplayNotice(page);
@@ -1248,7 +1250,7 @@ public class SetupActivity extends Activity {
         final SharedPreferences hudPrefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
         SwitchCompat fade = UiKit.switchRow(content,
             getString(R.string.setup_switch_hud_fade), getString(R.string.setup_switch_hud_fade_desc));
-        fade.setChecked(hudPrefs.getBoolean(InGameHud.PREF_FADE, true));
+        fade.setChecked(hudPrefs.getBoolean(InGameHud.PREF_FADE, false));
         final Slider fadeLevel = new Slider(this);
         fadeLevel.setValueFrom(20f);
         fadeLevel.setValueTo(100f);
@@ -1505,6 +1507,21 @@ public class SetupActivity extends Activity {
         // GeneralsX @feature Flux Build 07/11/2026 The Flux Build Telegram channel (owner's request).
         UiKit.listRow(about, R.drawable.ic_gzh_telegram, getString(R.string.help_telegram_title),
             getString(R.string.help_telegram_desc), this::openTelegram);
+        UiKit.listRow(about, R.drawable.ic_gzh_download,
+            LocaleHelper.isArabic(this) ? "التحقق من التحديثات" : "Check for updates",
+            LocaleHelper.isArabic(this) ? "ابحث عن إصدار جديد من Generals" : "Look for a new Generals release",
+            () -> OsamaUpdateManager.checkAsync(this, true));
+        LinearLayout support = UiKit.card(page);
+        UiKit.sectionHeader(support, R.drawable.ic_gzh_heart,
+            LocaleHelper.isArabic(this) ? "الدعم والتبرعات" : "Support & donations", false);
+        UiKit.supporting(support, LocaleHelper.isArabic(this)
+            ? "إذا أعجبتك هذه النسخة، يمكنك دعم تطويرها عبر USDT على شبكة TRC20:"
+            : "If you enjoy this build, you can support its development with USDT on the TRC20 network:");
+        TextView usdt = UiKit.body(support, "USDT (TRC20)\n" + OsamaSupport.address());
+        usdt.setTextIsSelectable(true);
+        UiKit.button(support, UiKit.BTN_TONAL, R.drawable.ic_gzh_copy,
+            LocaleHelper.isArabic(this) ? "نسخ العنوان" : "Copy address",
+            () -> OsamaSupport.copyAddress(this));
 
         LinearLayout legal = UiKit.card(page);
         UiKit.sectionHeader(legal, R.drawable.ic_gzh_doc,
@@ -1587,7 +1604,7 @@ public class SetupActivity extends Activity {
     // and nothing here should stand between a player and the Play button. Text, languages and
     // entries all come from the published support.json (SupportLinks), none from this APK.
     // GeneralsX @feature Flux Build 05/11/2026 Who makes Flux Build.
-    static final String TELEGRAM_URL = "https://t.me/FluxBuild";
+    static final String TELEGRAM_URL = "https://t.me/GeneralsMobileOnline";
 
     private void openTelegram() {
         try {
@@ -1597,18 +1614,54 @@ public class SetupActivity extends Activity {
         }
     }
 
+    private void buildOsamaNewsSection(LinearLayout page) {
+        LinearLayout container = new LinearLayout(this);
+        container.setOrientation(LinearLayout.VERTICAL);
+        container.setVisibility(View.GONE);
+        page.addView(container);
+        OsamaNews.loadAsync(this, items -> {
+            if (items.isEmpty() || isFinishing()) {
+                return;
+            }
+            container.removeAllViews();
+            LinearLayout card = UiKit.card(container);
+            UiKit.sectionHeader(card, R.drawable.ic_gzh_info,
+                LocaleHelper.isArabic(this) ? "الأخبار" : "News", false);
+            for (String[] item : items) {
+                if (item[0] != null && !item[0].isEmpty()) {
+                    TextView title = UiKit.body(card, item[0]);
+                    title.setTypeface(Typeface.DEFAULT_BOLD);
+                }
+                if (item[1] != null && !item[1].isEmpty()) {
+                    UiKit.supporting(card, item[1]);
+                }
+                if (item[2] != null && !item[2].isEmpty()) {
+                    final String url = item[2];
+                    UiKit.button(card, UiKit.BTN_TONAL, R.drawable.ic_gzh_globe,
+                        LocaleHelper.isArabic(this) ? "فتح الرابط" : "Open link",
+                        () -> {
+                            try {
+                                startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url)));
+                            } catch (Exception ignored) {
+                            }
+                        });
+                }
+            }
+            container.setVisibility(View.VISIBLE);
+        });
+    }
+
     private void buildCreditsSection(LinearLayout page) {
         LinearLayout card = UiKit.card(page);
         UiKit.sectionHeader(card, R.drawable.ic_gzh_heart, getString(R.string.credits_title), false);
-        creditRow(card, getString(R.string.credits_role_lead), "ONA | FLUX");
-        creditRow(card, getString(R.string.credits_role_codev), "ONA | HASHEM");
-        creditRow(card, getString(R.string.credits_role_tester), "ONA | pharoh | The Dr.");
+        creditRow(card, getString(R.string.credits_role_lead), "osama0000-bit");
 
         // GeneralsX @feature Flux Build 06/11/2026 Pioneers: the work this build stands on (owner's
         // request). Names as their authors publish them; what each did, translated.
         LinearLayout pioneers = UiKit.card(page);
         UiKit.sectionHeader(pioneers, R.drawable.ic_gzh_globe, getString(R.string.credits_pioneers_title), false);
         UiKit.supporting(pioneers, getString(R.string.credits_pioneers_intro));
+        creditRow(pioneers, getString(R.string.credits_role_flux), "FLUX");
         creditRow(pioneers, getString(R.string.credits_role_mysorez), "MYSOREZ");
         creditRow(pioneers, getString(R.string.credits_role_fbraz3), "fbraz3");
         creditRow(pioneers, getString(R.string.credits_role_fighter19), "fighter19");
@@ -2752,17 +2805,6 @@ public class SetupActivity extends Activity {
             contentHost.post(this::buildUi);
         });
 
-        // GeneralsX @feature Flux Build 10/11/2026 Arabic style switch (LocaleHelper), Arabic only.
-        if (LocaleHelper.isArabic(this)) {
-            SwitchCompat slang = UiKit.switchRow(card,
-                getString(R.string.setup_switch_egyptian_slang), getString(R.string.setup_switch_egyptian_slang_desc));
-            slang.setChecked(LocaleHelper.useEgyptianSlang(this));
-            slang.setOnCheckedChangeListener((button, checked) -> {
-                if (checked == LocaleHelper.useEgyptianSlang(this)) return;
-                LocaleHelper.setEgyptianSlang(this, checked);
-                contentHost.post(this::recreate);
-            });
-        }
     }
 
     // GeneralsX @feature Flux Build 10/11/2026 Offline money boost: the engine reads this marker
@@ -3916,6 +3958,27 @@ public class SetupActivity extends Activity {
             none &= !on;
         }
         return none ? 0 : (all ? 1 : 2);
+    }
+
+    /**
+     * Generals build: higher camera on by default on first launch. The native side reads the
+     * control_scheme file directly and a missing file means the Classic scheme, so the default
+     * is seeded as a file -- but only on a fresh install (no saved setup preferences yet and no
+     * control_scheme file), so an existing player's Classic choice is never overridden.
+     */
+    private void seedDefaultControlScheme() {
+        File file = new File(getFilesDir(), CONTROL_SCHEME_FILE);
+        if (file.exists()) {
+            return;
+        }
+        if (!getSharedPreferences(PREFS_NAME, MODE_PRIVATE).getAll().isEmpty()) {
+            return; // existing install: absence of the file is the player's Classic choice
+        }
+        boolean[] state = new boolean[CONTROL_SCHEME_KEYS.length];
+        for (int i = 0; i < CONTROL_SCHEME_KEYS.length; i++) {
+            state[i] = "camera_high".equals(CONTROL_SCHEME_KEYS[i]);
+        }
+        writeControlScheme(file, state);
     }
 
     private static boolean[] readControlScheme(File file) {
@@ -7043,7 +7106,6 @@ public class SetupActivity extends Activity {
         { R.string.setup_card_text_size, TAB_INTERFACE },
         { R.string.setup_card_interface_scale, TAB_INTERFACE },
         { R.string.nav_style_title, TAB_INTERFACE },
-        { R.string.setup_switch_egyptian_slang, TAB_INTERFACE },
         { R.string.backup_title, TAB_INTERFACE },
         { R.string.setup_button_view_logs, TAB_INTERFACE },
         { R.string.netdiag_title, TAB_INTERFACE },
@@ -7275,6 +7337,11 @@ public class SetupActivity extends Activity {
         // (Before 1.4.4: the cap was 1080p on 6 GB devices and 1440p on 8 GB+ devices; the screen's own aspect
         // ratio is preserved and a smaller panel is never upscaled.
         prefs.put("Resolution", profile.targetWidth + " " + profile.targetHeight);
+        // Generals build: production-above-buildings overlay off by default on first launch;
+        // an existing explicit choice in Options.ini is kept.
+        if (!prefs.containsKey("ObserverProductionQueue")) {
+            prefs.put("ObserverProductionQueue", "no");
+        }
         prefs.put("StaticGameLOD", profile.lod);
         prefs.put("IdealStaticGameLOD", profile.lod);
         if (!writeKeyValueFile(optionsIniFile(), prefs)) {
