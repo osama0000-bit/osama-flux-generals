@@ -216,6 +216,7 @@ jobs:
           VNAME="$(sed -n "s/.*versionName='\([^']*\)'.*/\1/p" <<< "${BADGE}")"
           case "${PKG}" in
             com.generalsx.flux.community) VARIANT=Community ;;
+                      com.osamagenerals.flux)       VARIANT=Community ;;
             com.generalsx.flux.personal)  VARIANT=Personal ;;
             com.generalsx.flux.netv2)     VARIANT=NetV2 ;;  # GeneralsX 28/11/2026 v2-network-overhaul, installed beside the others
             *) echo "::error::unexpected applicationId ${PKG}"; exit 1 ;;
