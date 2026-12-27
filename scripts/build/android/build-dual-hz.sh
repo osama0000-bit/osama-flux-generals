@@ -36,7 +36,7 @@ export GX_KEEP_SYMBOLS_DIR="${GX_KEEP_SYMBOLS_DIR:-${REPO}/build/symbols/${VERSI
 echo "Symbol tables go to ${GX_KEEP_SYMBOLS_DIR}"
 
 echo "=== pass 1 of 2: 60 Hz engine ==="
-GX_EXTRA_CMAKE="-DSAGE_HIGH_FPS_SIM=ON" "${SCRIPT_DIR}/build-local-sandboxed.sh"
+GX_EXTRA_CMAKE="-DSAGE_HIGH_FPS_SIM=ON" bash "${SCRIPT_DIR}/build-local-sandboxed.sh"
 
 BUILT="${REPO}/build/android-vulkan/GeneralsMD/Code/Main/libmain.so"
 [ -f "${BUILT}" ] || { echo "60 Hz libmain.so missing at ${BUILT}"; exit 1; }
@@ -51,7 +51,7 @@ echo "60 Hz base-game engine set aside: ${STASH_BASE} ($(du -h "${STASH_BASE}" |
 
 echo "=== pass 2 of 2: 30 Hz engines, then package all four ==="
 GX_EXTRA_CMAKE="-DSAGE_HIGH_FPS_SIM=OFF" GX_SECOND_GAME_LIB="${STASH}" GX_SECOND_BASE_GAME_LIB="${STASH_BASE}" \
-    "${SCRIPT_DIR}/build-local-sandboxed.sh"
+    bash "${SCRIPT_DIR}/build-local-sandboxed.sh"
 
 FINGERPRINT_END="$("${SCRIPT_DIR}/engine-fingerprint.sh")"
 if [ "${FINGERPRINT_START}" != "${FINGERPRINT_END}" ]; then
