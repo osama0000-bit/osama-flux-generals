@@ -144,6 +144,11 @@ public class GeneralsOnlineActivity extends Activity {
         }
         // GeneralsX @feature Flux Build 13/12/2026 Sign-in is the game's (GenOnlineSignIn); this card says how.
         UiKit.supporting(statusCard, getString(R.string.online_signin_in_game));
+        boolean batteryExempt = SetupActivity.isIgnoringBatteryOptimizations(this);
+        UiKit.listRow(statusCard, batteryExempt ? R.drawable.ic_gzh_check : R.drawable.ic_gzh_info,
+            getString(R.string.battery_opt_title),
+            getString(batteryExempt ? R.string.battery_opt_desc_on : R.string.battery_opt_desc_off),
+            () -> SetupActivity.requestBatteryOptimizationExemption(this));
         signOutButton = UiKit.button(statusCard, UiKit.BTN_DANGER, R.drawable.ic_gzh_trash,
             getString(R.string.online_button_sign_out), this::onSignOut);
 
@@ -485,9 +490,26 @@ public class GeneralsOnlineActivity extends Activity {
                 error = e.getMessage() != null ? e.getMessage() : e.getClass().getSimpleName();
                 NetworkTrace.write(app, "[go-data] update from the launcher failed: " + e);
             }
+            // GeneralsX @feature Flux Build 25/12/2026 Also download & verify Community Patch 1.0.1 alongside GO pack.
+            String patchUpdated = null;
+            String patchError = null;
+            try {
+                patchUpdated = GoDataUpdater.ensureCommunityPatch(app, (done, total) -> handler.post(() -> {
+                    if (isFinishing() || isDestroyed()) {
+                        return;
+                    }
+                    int pct = (int) (done * 100 / Math.max(1, total));
+                    dataPackStatus.setText(getString(R.string.go_patch_progress, pct));
+                }));
+            } catch (Exception e) {
+                patchError = e.getMessage() != null ? e.getMessage() : e.getClass().getSimpleName();
+                NetworkTrace.write(app, "[community-patch] update from the launcher failed: " + e);
+            }
             GoLauncherState.patchSha256(app);
             final String goUpdated = updated;
             final String goError = error;
+            final String cpUpdated = patchUpdated;
+            final String cpError = patchError;
             handler.post(() -> {
                 dataPackBusy = false;
                 if (isFinishing() || isDestroyed()) {
@@ -502,8 +524,16 @@ public class GeneralsOnlineActivity extends Activity {
                 } else {
                     goLine = getString(R.string.online_update_go_current, GoDataUpdater.currentRelease(app));
                 }
+                final String patchLine;
+                if (cpError != null) {
+                    patchLine = getString(R.string.online_update_patch_failed, cpError);
+                } else if (cpUpdated != null) {
+                    patchLine = getString(R.string.online_update_patch_done, cpUpdated);
+                } else {
+                    patchLine = getString(R.string.online_update_patch_current, GoDataUpdater.COMMUNITY_PATCH_VERSION);
+                }
                 dataPackShowsResult = true;
-                dataPackStatus.setText(goLine + "\n" + getString(R.string.online_update_patch_kept));
+                dataPackStatus.setText(goLine + "\n" + patchLine);
             });
         }, "gx-online-update").start();
     }
