@@ -1377,6 +1377,9 @@
     <string name="go_update_progress">Updating the Generals Online data… %1$d%%</string>
     <string name="go_update_done">Generals Online data updated to %1$s</string>
     <string name="go_update_failed">Could not update the Generals Online data (%1$s). Starting with the current data.</string>
+    <string name="go_patch_progress">Downloading Community Patch 1.0.1… %1$d%%</string>
+    <string name="go_patch_done">Community Patch %1$s installed and verified</string>
+    <string name="go_patch_failed">Could not download Community Patch 1.0.1 (%1$s). Starting without updating it.</string>
     <!-- GeneralsX @feature Flux Build 13/12/2026 GeneralsOnline screen: in-game sign-in, real pack and patch versions, smart Update -->
     <string name="online_signin_in_game">You sign in inside the game: tap Online in the game\'s menu, sign in on GeneralsOnline\'s page in the browser, then go back to the game. The game remembers you after that.</string>
     <string name="online_signin_status_saved">Signed in to GeneralsOnline on this device. The game keeps the session.</string>
@@ -1399,9 +1402,47 @@
     <string name="online_update_go_done">Updated the GeneralsOnline pack to %1$s.</string>
     <string name="online_update_go_current">Up to date. GeneralsOnline pack %1$s is the newest on the server.</string>
     <string name="online_update_patch_kept">The community patch was left as it is: the phone can\'t check for a newer patch yet.</string>
+    <string name="online_update_patch_current">Community Patch %1$s is already installed and verified.</string>
+    <string name="online_update_patch_done">Community Patch %1$s downloaded and verified.</string>
+    <string name="online_update_patch_failed">Couldn\'t download Community Patch 1.0.1 (%1$s).</string>
     <string name="online_datapacks_chip_patch_missing">Community patch 1.0.1 missing</string>
     <string name="online_datapacks_chip_patch_other">Patch won\'t match PC rooms</string>
     <string name="setup_card_gameplay">Gameplay</string>
     <string name="setup_switch_building_production">Production above buildings</string>
     <string name="setup_switch_building_production_desc">Shows queued units, upgrades and a progress bar above buildings (yours while playing, everyone\'s while observing or watching replays). Turn off for the classic look.</string>
+    <!-- GeneralsX @feature Flux Build 1.5 easy map making (World Builder) -->
+    <string name="wb_menu_ai_paths">Computer paths</string>
+    <string name="wb_ai_paths_done">Computer paths made for %1$d players. Undo removes them.</string>
+    <string name="wb_ai_paths_none">Nothing to do: place at least 2 start points, or every player already has paths.</string>
+    <string name="wb_set_easy">Easy mode</string>
+    <string name="wb_set_easy_desc">Only the hand, raise, lower, smooth and objects tools.</string>
+    <string name="wb_guide_8_title">Computer paths</string>
+    <string name="wb_guide_8_body">So the computer attacks and defends well on your map: Menu, Computer paths. Each player gets three roads from the middle to the base (Center, Flank, Backdoor) and two areas around the base. Players that already have them are left alone.</string>
+    <string name="wb_guide_9_title">Easy mode and the HTML editor</string>
+    <string name="wb_guide_9_body">Settings, Easy mode shows only the tools a first map needs. The map editor in the launcher has ready maps (desert, mountains, river, islands, city), mirror painting, team orders, ready missions and lessons; its maps open here too.</string>
+    <string name="wb_menu_autopaint">Auto paint</string>
+    <string name="wb_autopaint_desert">Desert</string>
+    <string name="wb_autopaint_europe">Europe</string>
+    <string name="wb_autopaint_snow">Snow</string>
+    <string name="wb_autopaint_done">Painted by height and slope. Undo brings it back.</string>
+    <string name="wb_autopaint_fail">Could not paint: this game lacks those textures.</string>
+    <string name="battery_opt_title">Background &amp; battery (for sign-in)</string>
+    <string name="battery_opt_desc_on">Battery optimization is disabled for Flux. Sign-in in the browser stays safe.</string>
+    <string name="battery_opt_desc_off">Allow unrestricted battery so Android does not close Flux while you sign in from the browser.</string>
+    <string name="battery_opt_button">Allow unrestricted battery</string>
+    <string name="battery_opt_dialog_title">Keep Flux alive during sign-in</string>
+    <string name="battery_opt_dialog_body">When you sign in online, Flux opens your browser. If Android restricts battery for Flux, the app may close and lose the login when you come back. Allow unrestricted battery?</string>
+    <string name="battery_opt_dialog_allow">Allow (Recommended)</string>
+    <string name="battery_opt_dialog_skip">Continue anyway</string>
+    <string name="battery_opt_unavailable">Could not open battery settings. Open Android Settings, Apps, Flux, Battery, Unrestricted.</string>
+    <string name="simple_mode_title">Simple mode</string>
+    <string name="simple_mode_desc">A super-simple launcher for beginners: Play, Online, Map Maker, battery permission, and clear game-archive setup steps.</string>
+    <string name="simple_mode_exit">Switch to full (advanced) interface</string>
+    <string name="simple_mode_map_maker">Map Maker (easy)</string>
+    <string name="simple_mode_map_maker_desc">Generate full city, desert, river, fortress, or island maps and edit them easily.</string>
+    <string name="simple_mode_ready">Game archive is ready! Tap Play or Play online.</string>
+    <string name="simple_mode_missing">Game archive not set yet. Follow the 3 steps below.</string>
+    <string name="archive_guide_title">How to install the game archive</string>
+    <string name="archive_guide_body">1) Extract the game files (not .zip/.rar) into one folder on your phone, e.g. Download/Generals.\n2) Make sure these files are directly inside that folder:\n   • Zero Hour: INIZH.big, TexturesZH.big, AudioZH.big\n   • Generals: INI.big, Textures.big, Audio.big\n3) Tap “Pick game folder” and select that folder.\n4) For Online, allow unrestricted battery so sign-in does not reset when returning from the browser.</string>
+    <string name="archive_guide_pick">Pick game folder</string>
 </resources>
