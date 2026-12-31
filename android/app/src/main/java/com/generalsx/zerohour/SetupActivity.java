@@ -1786,6 +1786,8 @@ public class SetupActivity extends Activity {
         LinearLayout card = UiKit.card(page);
         UiKit.sectionHeader(card, R.drawable.ic_gzh_heart, getString(R.string.credits_title), false);
         creditRow(card, getString(R.string.credits_role_lead), "osama0000-bit");
+        creditRow(card, getString(R.string.credits_role_codev), "ONA | HASHEM");
+        creditRow(card, getString(R.string.credits_role_tester), "ONA | pharoh | Dr.Abd Alwhab");
 
         // GeneralsX @feature Flux Build 06/11/2026 Pioneers: the work this build stands on (owner's
         // request). Names as their authors publish them; what each did, translated.

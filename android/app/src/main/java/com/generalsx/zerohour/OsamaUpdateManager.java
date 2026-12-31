@@ -40,7 +40,7 @@ import java.nio.charset.StandardCharsets;
  */
 final class OsamaUpdateManager {
     /** This build's own number; bump on every Osama release, whatever the Flux version is. */
-    static final int OSAMA_BUILD = 3;
+    static final int OSAMA_BUILD = 4;
 
     private static final String UPDATE_URL =
         "https://raw.githubusercontent.com/osama0000-bit/osama-flux-generals/v2.0-osama-community/update-osama.json";
