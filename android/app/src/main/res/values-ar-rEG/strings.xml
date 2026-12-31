@@ -486,7 +486,7 @@
     <string name="setup_sources_zh_art_missing">فولدر Zero Hour مفيهوش TexturesZH.big، فـ Generals مش هتقدر تستلف صوره: %1$s</string>
     <string name="setup_sources_base_ok">أرشيفات Generals الأصلية لـ Zero Hour: %1$s</string>
     <string name="setup_sources_base_auto">Zero Hour بتدوّر على أرشيفات Generals الأصلية جوه فولدرها (ZH_Generals) أو جنبه؛ اختار فولدر تحت لو موجودين في حتة تانية.</string>
-    <string name="about_flux_credits">Flux Build %1$s — تطوير وصيانة Flux</string>
+    <string name="about_flux_credits">Generals %1$s — من osama0000-bit</string>
     <string name="setup_card_touch_controls">تحكم الموبايل</string>
     <string name="setup_button_touch_controls">ظبّط أزرار اللمس</string>
     <string name="setup_touch_controls_help">اعمل لوحة اختصارات بتاعتك جوه اللعبة: زوّد أو شيل زراير، اختار أزرار الكيبورد ومعاها Ctrl/Shift/Alt، اسحب كل زرار للمكان اللي يريحك، وظبّط سرعة تحريك الكاميرا وحجم الزراير والشفافية.</string>
@@ -1258,7 +1258,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">طريقة التحكم</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Generals Native</string>
     <string name="ona_style_ona">ONA Style</string>
     <string name="ona_style_help">تحكم على طريقة Winlator جوه اللعبة نفسها: زراير، صف أرقام، D-pad وعصا تحكم (stick). الـ stick والـ D-pad بيحرّكوا الكاميرا (الأسهم). مش محتاج أي تطبيق تاني ولا أي صلاحية. من أول لعبة جاية.</string>
     <string name="ona_profile_title">البروفايل</string>

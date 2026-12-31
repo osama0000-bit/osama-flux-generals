@@ -522,7 +522,7 @@
     <string name="setup_sources_base_auto">تبحث Zero Hour عن أرشيفات Generals الأصلية داخل مجلدها (ZH_Generals) أو بجواره؛ اختر مجلدًا أدناه إذا كانت في مكان آخر.</string>
 
 
-    <string name="about_flux_credits">Generals %1$s — من osama0000-bit، مبنية على نسخة Flux</string>
+    <string name="about_flux_credits">Generals %1$s — من osama0000-bit</string>
 
     <string name="setup_button_import_map">استورد خريطة (.map أو .zip)</string>
     <string name="setup_toast_pick_archive">اختر ملف .map أو أرشيف .zip</string>
@@ -1336,7 +1336,7 @@
     <string name="ona_profile_rts">Flux RTS</string>
     <string name="ona_profile_minimal">Flux Minimal</string>
     <string name="ona_style_title">طريقة التحكم</string>
-    <string name="ona_style_flux">Flux Native</string>
+    <string name="ona_style_flux">Generals Native</string>
     <string name="ona_style_ona">ONA Style</string>
     <string name="ona_style_help">تحكم على طريقة Winlator داخل اللعبة نفسها: أزرار، وصف أرقام، وD-pad وعصا تحكم (stick). تحرّك عصا التحكم وD-pad الكاميرا (الأسهم). لا تحتاج إلى أي تطبيق آخر ولا أي إذن. من المباراة التالية.</string>
     <string name="ona_profile_title">الملف</string>
@@ -1460,16 +1460,16 @@
     <string name="mods_fp_diff_header">ملفات مختلفة (%1$d):</string>
     <string name="mods_fp_missing_header">ملفات ناقصة على جهازك (%1$d):</string>
     <string name="mods_fp_extra_header">ملفات زائدة على جهازك (%1$d):</string>
-    <string name="flux_mods_title">Flux Mods</string>
+    <string name="flux_mods_title">Generals Mods</string>
     <string name="flux_mods_subtitle">تصفّح Mods وحمّلها وثبّتها تلقائياً</string>
-    <string name="flux_mods_open_button">تصفّح متجر Flux Mods</string>
+    <string name="flux_mods_open_button">تصفّح متجر Generals Mods</string>
     <string name="flux_mods_refresh">تحديث</string>
     <string name="flux_mods_search_hint">ابحث عن Mod أو مطوّر…</string>
     <string name="flux_mods_filter_all">الكل</string>
     <string name="flux_mods_filter_installed">المثبّت</string>
     <string name="flux_mods_sort_popular">الأكثر تحميلاً</string>
     <string name="flux_mods_sort_name">أ–ي</string>
-    <string name="flux_mods_loading">جارٍ تحميل قائمة Flux Mods…</string>
+    <string name="flux_mods_loading">جارٍ تحميل قائمة Generals Mods…</string>
     <string name="flux_mods_error">تعذّر تحميل القائمة: %1$s</string>
     <string name="flux_mods_count">عرض %1$d من %2$d Mod</string>
     <string name="flux_mods_badge_installed">✓ مثبّت</string>

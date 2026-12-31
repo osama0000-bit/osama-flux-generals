@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Generals</string>
     <string name="common_cancel">ยกเลิก</string>
-    <string name="about_flux_credits">Flux Build %1$s — ดูแลและพัฒนาโดย Flux</string>
+    <string name="about_flux_credits">Generals %1$s — by osama0000-bit</string>
     <string name="setup_window_title">การตั้งค่า Generals</string>
     <string name="setup_title">Command &amp; Conquer Generals: Zero Hour</string>
     <string name="setup_title_generals">Command &amp; Conquer Generals</string>
@@ -1409,16 +1409,16 @@
     <string name="mods_fp_diff_header">Modified files (%1$d):</string>
     <string name="mods_fp_missing_header">Missing on your device (%1$d):</string>
     <string name="mods_fp_extra_header">Extra on your device (%1$d):</string>
-    <string name="flux_mods_title">Flux Mods</string>
+    <string name="flux_mods_title">Generals Mods</string>
     <string name="flux_mods_subtitle">Browse, download &amp; auto-install mods</string>
-    <string name="flux_mods_open_button">Browse Flux Mods store</string>
+    <string name="flux_mods_open_button">Browse Generals Mods store</string>
     <string name="flux_mods_refresh">Refresh</string>
     <string name="flux_mods_search_hint">Search mods or creators…</string>
     <string name="flux_mods_filter_all">All</string>
     <string name="flux_mods_filter_installed">Installed</string>
     <string name="flux_mods_sort_popular">Popular</string>
     <string name="flux_mods_sort_name">A–Z</string>
-    <string name="flux_mods_loading">Loading Flux Mods catalog…</string>
+    <string name="flux_mods_loading">Loading Generals Mods catalog…</string>
     <string name="flux_mods_error">Could not load catalog: %1$s</string>
     <string name="flux_mods_count">Showing %1$d of %2$d mods</string>
     <string name="flux_mods_badge_installed">✓ INSTALLED</string>
